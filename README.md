@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @simulator7
 - 👀 I’m interested in ...simulations
 - 🌱 I’m currently learning ...github
-- 💞️ I’m looking to collaborate on ...vasp
+- 💞️ I’m looking to collaborate on ...AI training
 - 📫 How to reach me ...akunereal@gmail.com
 - 😄 Pronouns: ...He
 - ⚡ Fun fact: ...lemonSucker
