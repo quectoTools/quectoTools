@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @quectoTools
 - 👀 I’m interested in ...simulations
 - 🌱 I’m currently learning ...lifeOnEarth
-- 💞️ I’m looking to collaborate on ...AI training
+- 💞️ I’m looking to collaborate on ...AI
 - 📫 How to reach me ...akunereal@gmail.com
 - 😄 Pronouns: ...He
 - ⚡ Fun fact: ...lemonSucker
