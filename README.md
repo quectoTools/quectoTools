@@ -1,4 +1,4 @@
--<p align="center">
+<p align="center">
   <img src="./logo.svg" width="160" alt="quectoTools Logo" />
 </p>
 <h1 align="center">quectoTools</h1>
