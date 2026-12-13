@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./logo.svg" width="160" alt="quectoTools Logo" />
+  <img src="./githubLogo.svg" width="160" alt="quectoTools Logo" />
 </p>
 <h1 align="center">quectoTools</h1>
 <p align="center">Lightweight, zero-bloat utilities for everyday workflows.</p>
