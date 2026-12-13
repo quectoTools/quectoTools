@@ -8,7 +8,7 @@
 - 👀 I’m interested in ...doing
 - 🌱 I’m currently learning ...lifeOnEarth
 - 💞️ I’m looking to collaborate on ...AI
-- 📫 How to reach me ...akunereal@gmail.com
+- 📫 How to reach me ...kumar0005@as.edu.tw
 - 😄 Pronouns: ...He
 - ⚡ Fun fact: ...lemonSucker
 
